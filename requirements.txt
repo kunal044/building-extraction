@@ -1,0 +1,10 @@
+tensorflow>=2.12
+numpy
+pandas
+matplotlib
+scikit-learn
+albumentations
+opencv-python
+pillow
+tqdm
+streamlit>=1.28
